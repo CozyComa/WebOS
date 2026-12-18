@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>WebOS</title>
+        <script src="script.js" defer></script>       
+        <link rel="stylesheet" href="style.css"> 
+    </head>
+    <body id="Display">
+        <section id="Desktop"></section>
+        <section id="Taskbar">
+            <section id="AppIconList"></section>
+            <section id="Settings">
+                <section id="SettingsIcon"></section>
+                <section id="SettingMenu">
+                    <section id="MainColorSetting">
+                        <span class="SettingTitle">Main Color</span><input type="range" id="MCRange" class="SettingControl SettingRange"></input>
+                    </section>
+                    <section id="SecondaryColorSetting">
+                        <span class="SettingTitle">Secondary Color</span><input type="checkbox" id="SCCheck" class="SettingControl SettingCheck"></input>
+                    </section>
+                    <section id="DTSetting">
+                        <span class="SettingTitle">Toggle Date and Time</span><input type="checkbox" id="DTCheck" class="SettingControl SettingCheck"></input>
+                    </section>
+                    <section id="TaskTransparencySetting">
+                        <span class="SettingTitle">Toggle taskbar transparency</span><input type="range" id="TaskTRange" class="SettingControl SettingRange"></input>
+                    </section>
+                    <section id="TitleTransparencySetting">
+                        <span class="SettingTitle">Toggle titlebar transparency</span><input type="range" id="TitleTRange" class="SettingControl SettingRange"></input>
+                    </section>
+                </section>
+            </section>
+        </section>
+    </body>
+</html>
