@@ -1,34 +1,130 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>WebOS</title>
-        <script src="script.js" defer></script>       
-        <link rel="stylesheet" href="style.css"> 
-    </head>
-    <body id="Display">
-        <section id="Desktop"></section>
-        <section id="Taskbar">
-            <section id="AppIconList"></section>
-            <section id="Settings">
-                <section id="SettingsIcon"></section>
-                <section id="SettingMenu">
-                    <section id="MainColorSetting">
-                        <span class="SettingTitle">Main Color</span><input type="range" id="MCRange" class="SettingControl SettingRange"></input>
+
+<head>
+    <title>WebOS</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="Display">
+    <section id="Blueprints">
+        <section id="Icons">
+            <div class="Icon SettingsIcon">
+                <section class="SettingsIconUnit">
+                    <section class="SettingsIconT">
+                        <section class="SettingsIconCircle SettingsIconCircleT"></section>
                     </section>
-                    <section id="SecondaryColorSetting">
-                        <span class="SettingTitle">Secondary Color</span><input type="checkbox" id="SCCheck" class="SettingControl SettingCheck"></input>
+                    <section class="SettingsIconB">
+                        <section class="SettingsIconCircle SettingsIconCircleB"></section>
                     </section>
-                    <section id="DTSetting">
-                        <span class="SettingTitle">Toggle Date and Time</span><input type="checkbox" id="DTCheck" class="SettingControl SettingCheck"></input>
+                </section>
+            </div>
+            <div class="AppIcon Icon FileExplorerIcon">
+                <section class="FileExplorerIconUnit">
+                    <section class="FEIPolygonA"></section>
+                    <section class="FEIPolygonB"></section>
+                </section>
+            </div>
+            <div class="AppIcon Icon TerminalIcon">
+                <section class="TerminalIconUnit">
+                    >>
+                </section>
+            </div>
+            <div class="AppIcon Icon ClockIcon">
+                <section class="ClockIconUnit">
+                    <svg viewBox="0 0 51 51" class="ClockIconSVG">
+                        <line x1="26" y1="26" x2="0" y2="26" stroke-linecap="butt" class="ClockIconLine1"></line>
+                        <line x1="26" y1="26" x2="26" y2="0" stroke-linecap="butt" class="ClockIconLine2"></line>
+                    </svg>
+                </section>
+            </div>
+            <div class="AppIcon Icon CalendarIcon">
+                <section class="CalendarIconUnit">
+                    <section class="CalendarIconTop"></section>
+                    <section class="CalendarIconBottom">
+                        <section class="CalendarIconRowT">
+                            <section class="CalendarIconBoxTL"></section>
+                            <section class="CalendarIconBoxTR"></section>
+                        </section>
+                        <section class="CalendarIconRowB">
+                            <section class="CalendarIconBoxBL"></section>
+                            <section class="CalendarIconBoxBR"></section>
+                        </section>
                     </section>
-                    <section id="TaskTransparencySetting">
-                        <span class="SettingTitle">Toggle taskbar transparency</span><input type="range" id="TaskTRange" class="SettingControl SettingRange"></input>
-                    </section>
-                    <section id="TitleTransparencySetting">
-                        <span class="SettingTitle">Toggle titlebar transparency</span><input type="range" id="TitleTRange" class="SettingControl SettingRange"></input>
-                    </section>
+                </section>
+            </div>
+            <div class="AppIcon Icon TextEditorIcon">
+                <section class="TextEditorIconUnit">
+                    T
+                </section>
+            </div>
+            <div class="AppIcon Icon PacmanIcon">
+                <section class="PacmanIconUnit">
+                    <section>PC</section>
+                    <section>MN</section>
+                </section>
+            </div>
+            <div class="AppIcon Icon SnakeIcon">
+                <section class="SnakeIconUnit">
+                    <section>SN</section>
+                    <section>KE</section>
+                </section>
+            </div>
+            <div class="AppIcon Icon DinosaurIcon">
+                <section class="DinosaurIconUnit">
+                    <section>DI</section>
+                    <section>NO</section>
+                </section>
+            </div>
+        </section>
+        <section class="Window">
+            <section class="WindowTB">
+                <section class="WindowTitleArea">
+                    <section class="WindowIcon"></section>
+                    <section class="WindowTitle"></section>
+                </section>
+                <section class="WindowActions">
+                    <section>-</section>
+                    <section>x</section>
+                </section>
+            </section>
+            <section class="WindowAA"></section>
+        </section>
+    </section>
+    <section id="Desktop"></section>
+    <section id="Taskbar">
+        <section id="DTInfo">
+            <section id="TaskTime"></section>
+            <section id="TaskDate"></section>
+        </section>
+        <section id="AppIconList"></section>
+        <section id="Settings">
+            <section id="SettingsIcon"></section>
+            <section id="SettingMenu">
+                <section id="MainColorSetting">
+                    <span class="SettingTitle">Main Color</span><input type="range" id="MCRange"
+                        class="SettingControl SettingRange"></input>
+                </section>
+                <section id="SecondaryColorSetting">
+                    <span class="SettingTitle">Secondary Color</span><input type="checkbox" id="SCCheck"
+                        class="SettingControl SettingCheck"></input>
+                </section>
+                <section id="DTSetting">
+                    <span class="SettingTitle">Toggle Date and Time</span><input type="checkbox" id="DTCheck"
+                        class="SettingControl SettingCheck"></input>
+                </section>
+                <section id="TaskTransparencySetting">
+                    <span class="SettingTitle">Toggle taskbar transparency</span><input type="range" id="TaskTRange"
+                        class="SettingControl SettingRange"></input>
+                </section>
+                <section id="TitleTransparencySetting">
+                    <span class="SettingTitle">Toggle titlebar transparency</span><input type="range" id="TitleTRange"
+                        class="SettingControl SettingRange"></input>
                 </section>
             </section>
         </section>
-    </body>
+    </section>
+</body>
+
 </html>
